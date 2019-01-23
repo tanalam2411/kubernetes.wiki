@@ -175,13 +175,56 @@ W0123 03:38:06.619382   20029 proxy.go:140] Request filter disabled, your proxy 
 Starting to serve on [::]:8001
 ```
 
-**Visit url** - http://$vm_ip:8001/api/v1/namespaces/kube-system/services/http:kubernetes-dashboard:/proxy/#!/overview?namespace=default
+**Visit url** - [http://$vm_ip:8001/api/v1/namespaces/kube-system/services/http:kubernetes-dashboard:/proxy/#!/overview?namespace=default](http://$vm_ip:8001/api/v1/namespaces/kube-system/services/http:kubernetes-dashboard:/proxy/#!/overview?namespace=default)
 
 ___________________________________________________
 ![minikube kubernetes dashboard](https://github.com/tanalam2411/kubernetes/blob/master/wiki/minikube/minikube_dashboard.png)
 
+
+```sh
+tan@ubuntu:~$ sudo docker images
+REPOSITORY                                TAG                 IMAGE ID            CREATED             SIZE
+k8s.gcr.io/kube-apiserver                 v1.13.2             177db4b8e93a        12 days ago         181MB
+k8s.gcr.io/kube-proxy                     v1.13.2             01cfa56edcfc        12 days ago         80.3MB
+k8s.gcr.io/kube-controller-manager        v1.13.2             b9027a78d94c        12 days ago         146MB
+k8s.gcr.io/kube-scheduler                 v1.13.2             3193be46e0b3        12 days ago         79.6MB
+k8s.gcr.io/kubernetes-dashboard-amd64     v1.10.1             f9aed6605b81        5 weeks ago         122MB
+k8s.gcr.io/coredns                        1.2.6               f59dcacceff4        2 months ago        40MB
+k8s.gcr.io/etcd                           3.2.24              3cab8e1b9802        4 months ago        220MB
+k8s.gcr.io/kube-addon-manager             v8.6                9c16409588eb        11 months ago       78.4MB
+k8s.gcr.io/pause                          3.1                 da86e6ba6ca1        13 months ago       742kB
+gcr.io/k8s-minikube/storage-provisioner   v1.8.1              4689081edb10        14 months ago       80.8MB
+```
+
+```sh
+tan@ubuntu:~$ docker ps -a --format "table {{.Image}}\t{{.Command}}\t{{.Names}}"
+IMAGE                                     COMMAND                  NAMES
+f59dcacceff4                              "/coredns -conf /etc…"   k8s_coredns_coredns-86c58d9df4-sh4t9_kube-system_8d40415c-1f01-11e9-870d-000c290aab3c_31
+f59dcacceff4                              "/coredns -conf /etc…"   k8s_coredns_coredns-86c58d9df4-tm4xs_kube-system_8d3baad2-1f01-11e9-870d-000c290aab3c_31
+k8s.gcr.io/kubernetes-dashboard-amd64     "/dashboard --insecu…"   k8s_kubernetes-dashboard_kubernetes-dashboard-ccc79bfc9-mcp6r_kube-system_19629842-1f03-11e9-9d05-000c290aab3c_0
+k8s.gcr.io/pause:3.1                      "/pause"                 k8s_POD_kubernetes-dashboard-ccc79bfc9-mcp6r_kube-system_19629842-1f03-11e9-9d05-000c290aab3c_0
+9c16409588eb                              "/opt/kube-addons.sh"    k8s_kube-addon-manager_kube-addon-manager-minikube_kube-system_5c72fb06dcdda608211b70d63c0ca488_2
+k8s.gcr.io/pause:3.1                      "/pause"                 k8s_POD_kube-addon-manager-minikube_kube-system_5c72fb06dcdda608211b70d63c0ca488_2
+177db4b8e93a                              "kube-apiserver --au…"   k8s_kube-apiserver_kube-apiserver-minikube_kube-system_17fda278c4c6bf0960a7617fc361b9e1_1
+9c16409588eb                              "/opt/kube-addons.sh"    k8s_kube-addon-manager_kube-addon-manager-minikube_kube-system_5c72fb06dcdda608211b70d63c0ca488_1
+k8s.gcr.io/pause:3.1                      "/pause"                 k8s_POD_kube-addon-manager-minikube_kube-system_5c72fb06dcdda608211b70d63c0ca488_1
+gcr.io/k8s-minikube/storage-provisioner   "/storage-provisioner"   k8s_storage-provisioner_storage-provisioner_kube-system_8f7b9da2-1f01-11e9-870d-000c290aab3c_0
+k8s.gcr.io/pause:3.1                      "/pause"                 k8s_POD_storage-provisioner_kube-system_8f7b9da2-1f01-11e9-870d-000c290aab3c_0
+01cfa56edcfc                              "/usr/local/bin/kube…"   k8s_kube-proxy_kube-proxy-jrsxg_kube-system_8d3c9a65-1f01-11e9-870d-000c290aab3c_0
+k8s.gcr.io/pause:3.1                      "/pause"                 k8s_POD_coredns-86c58d9df4-sh4t9_kube-system_8d40415c-1f01-11e9-870d-000c290aab3c_0
+k8s.gcr.io/pause:3.1                      "/pause"                 k8s_POD_coredns-86c58d9df4-tm4xs_kube-system_8d3baad2-1f01-11e9-870d-000c290aab3c_0
+k8s.gcr.io/pause:3.1                      "/pause"                 k8s_POD_kube-proxy-jrsxg_kube-system_8d3c9a65-1f01-11e9-870d-000c290aab3c_0
+3193be46e0b3                              "kube-scheduler --ad…"   k8s_kube-scheduler_kube-scheduler-minikube_kube-system_9729a196c4723b60ab401eaff722982d_0
+3cab8e1b9802                              "etcd --advertise-cl…"   k8s_etcd_etcd-minikube_kube-system_921e1872a06526326df49bbd64ae6199_0
+b9027a78d94c                              "kube-controller-man…"   k8s_kube-controller-manager_kube-controller-manager-minikube_kube-system_b4bf37e5ec9f3db717a379275c31fb5f_0
+177db4b8e93a                              "kube-apiserver --au…"   k8s_kube-apiserver_kube-apiserver-minikube_kube-system_17fda278c4c6bf0960a7617fc361b9e1_0
+k8s.gcr.io/pause:3.1                      "/pause"                 k8s_POD_kube-scheduler-minikube_kube-system_9729a196c4723b60ab401eaff722982d_0
+k8s.gcr.io/pause:3.1                      "/pause"                 k8s_POD_kube-controller-manager-minikube_kube-system_b4bf37e5ec9f3db717a379275c31fb5f_0
+k8s.gcr.io/pause:3.1                      "/pause"                 k8s_POD_kube-apiserver-minikube_kube-system_17fda278c4c6bf0960a7617fc361b9e1_0
+k8s.gcr.io/pause:3.1                      "/pause"                 k8s_POD_etcd-minikube_kube-system_921e1872a06526326df49bbd64ae6199_0
+```
 ___________________________________________________
 Refs:
-1) https://stackoverflow.com/questions/42294304/minikube-install-in-ubuntu-vm-vt-x-amd-v-enabling-to-vm-inside-another-vm
-2) https://stackoverflow.com/questions/47173463/how-to-access-local-kubernetes-minikube-dashboard-remotely
+1) [https://stackoverflow.com/questions/42294304/minikube-install-in-ubuntu-vm-vt-x-amd-v-enabling-to-vm-inside-another-vm](https://stackoverflow.com/questions/42294304/minikube-install-in-ubuntu-vm-vt-x-amd-v-enabling-to-vm-inside-another-vm)
+2) [https://stackoverflow.com/questions/47173463/how-to-access-local-kubernetes-minikube-dashboard-remotely](https://stackoverflow.com/questions/47173463/how-to-access-local-kubernetes-minikube-dashboard-remotely)
 
