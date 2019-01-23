@@ -179,3 +179,9 @@ Starting to serve on [::]:8001
 
 ___________________________________________________
 ![minikube kubernetes dashboard](https://github.com/tanalam2411/kubernetes/blob/master/wiki/minikube/minikube_dashboard.png)
+
+___________________________________________________
+Refs:
+1) https://stackoverflow.com/questions/42294304/minikube-install-in-ubuntu-vm-vt-x-amd-v-enabling-to-vm-inside-another-vm
+2) https://stackoverflow.com/questions/47173463/how-to-access-local-kubernetes-minikube-dashboard-remotely
+
