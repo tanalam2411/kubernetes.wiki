@@ -1,6 +1,8 @@
 1) https://github.com/helm/helm
 2) https://github.com/projectcalico
 3) https://rancher.com/
+4) https://coreos.com/operators/
+
 
 Youtube channel - 
 1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ
