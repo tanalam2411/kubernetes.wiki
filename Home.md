@@ -2,6 +2,7 @@
 2) https://github.com/projectcalico
 3) https://rancher.com/
 4) https://coreos.com/operators/
+5) https://github.com/jfrog
 
 
 Youtube channel - 
