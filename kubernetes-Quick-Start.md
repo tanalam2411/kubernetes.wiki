@@ -84,4 +84,6 @@ spec:
 
 > kubectl scale rs/$RELICASET_NAME --replicas=$REPLICA_COUNT // kubectl scale rs/frontend --replicas=2
 
+> kubectl delete rs/$RELICASET_NAME
+
 
