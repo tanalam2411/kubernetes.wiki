@@ -6,7 +6,7 @@
 
 > kubectl get pods --all-namespaces -o wide
 
------------------------------------------------------------------------------
+______________________________________________________________________________________________________
 pod-example.yaml
 ```bash
 apiVersion: v1
@@ -89,4 +89,62 @@ spec:
 > kubectl delete rs/$RELICASET_NAME
 
 > kubectl delete pod $POD_NAME -n $NS_NAME
+
+________________________________________________________________________________________
+service-example.yaml:
+```bash
+kind: Service
+apiVersion: v1
+metadata:
+  name: my-awesome-service
+spec:
+  selector:
+    app: nginx
+  ports:
+  - protocol: TCP
+    port: 32768
+    targetPort: 80
+```
+
+> kubectl create -f ./service-example.yaml
+
+> kubectl get services
+
+> kubectl describe serivce my-awesome-service  
+
+________________________________________________________________________________________________________________
+deployexample.yaml
+
+```bash
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: example-deployment 
+  labels: 
+    app: nginx
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: nginx
+  template:
+    metadata:
+      labels:
+        app: nginx 
+    spec: 
+      containers:
+      - name: nginx
+        image: darealmc/nginx-k8s:v1
+        ports:
+        - containerPort: 80
+```
+
+> kubectl get deployment
+
+> kubectl create -f ./service-example.yaml
+
+> kubectl set image deployment.v1.apps/example-deployment nginx=darealmc/nginx-k8s:v2
+
+> kubectl describe deployment $DEPLOYMENT_NAME
+
 
