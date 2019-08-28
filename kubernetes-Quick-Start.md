@@ -37,5 +37,13 @@ spec:
 
 > kubectl create -f pod-example.yaml
 
+- `-n` or `--namespace` for namespace 
+
 > kubectl --namespace=podexample get pods -o wide
+
+> kubectl exec -it --namespace $NS_NAME $POD_NAME /bin/bash
+
+> kubectl describe pod/$POD_NAME -n $NS_NAME
+
+
 
