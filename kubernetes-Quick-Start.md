@@ -78,7 +78,7 @@ spec:
 
 > kubectl create -f ./replicas-example.yaml
 
-> kubectl describe rs/$REPLICA_NAME  // kubectl describe rs/frontend
+> kubectl describe rs/$REPLICASET_NAME  // kubectl describe rs/frontend
 
 > kubectl describe pod/$POD_NAME
 
