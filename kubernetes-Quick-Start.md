@@ -1,5 +1,7 @@
 **kubernetes Quick Start**
 
+> kubectl get namespaces
+
 > kubectl get nodes
 
 > kubectl get pods --all-namespaces -o wide
@@ -86,4 +88,5 @@ spec:
 
 > kubectl delete rs/$RELICASET_NAME
 
+> kubectl delete pod $POD_NAME -n $NS_NAME
 
