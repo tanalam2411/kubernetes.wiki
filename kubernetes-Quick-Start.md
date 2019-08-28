@@ -82,5 +82,6 @@ spec:
 
 > kubectl describe pod/$POD_NAME
 
+> kubectl scale rs/$RELICASET_NAME --replicas=$REPLICA_COUNT // kubectl scale rs/frontend --replicas=2
 
 
