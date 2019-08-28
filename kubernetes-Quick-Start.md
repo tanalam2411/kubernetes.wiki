@@ -78,9 +78,9 @@ spec:
 
 > kubectl create -f ./replicas-example.yaml
 
-> kubectl describe rs/$REPLICASET_NAME  // kubectl describe rs/frontend
+> kubectl get rs
 
-> kubectl describe pod/$POD_NAME
+> kubectl describe rs/$REPLICASET_NAME  // kubectl describe rs/frontend
 
 > kubectl scale rs/$RELICASET_NAME --replicas=$REPLICA_COUNT // kubectl scale rs/frontend --replicas=2
 
