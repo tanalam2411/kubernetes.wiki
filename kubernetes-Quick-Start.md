@@ -45,5 +45,42 @@ spec:
 
 > kubectl describe pod/$POD_NAME -n $NS_NAME
 
+____________________________________________________________________________________________
+- Replicaset
+
+```bash
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: frontend
+  labels:
+    app: nginx
+    tier: frontend
+spec:
+  replicas: 2
+  selector:
+    matchLabels: 
+      tier: frontend
+    matchExpressions:
+      - {key: tier, operator: In, values: [frontend]}
+  template:
+    metadata:
+      labels:
+        app: nginx
+        tier: frontend
+    spec:
+      containers:
+      - name: nginx
+        image: darealmc/nginx-k8s:v1
+        ports:
+        - containerPort: 80
+```
+
+> kubectl create -f ./replicas-example.yaml
+
+> kubectl describe rs/$REPLICA_NAME  // kubectl describe rs/frontend
+
+> kubectl describe pod/$POD_NAME
+
 
 
