@@ -5,6 +5,7 @@
 5) https://github.com/jfrog
 6) https://coreos.com/tectonic/ - provides enterprise-ready tools to deploy and manage Kubernetes clusters.
 7) https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/create-cluster-kubeadm/
+8) https://github.com/portworx/kvdb
 
 
 Youtube channel - 
