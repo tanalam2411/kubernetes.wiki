@@ -23,3 +23,7 @@
 
 > kubectl exec busybox nslookup kubernetes.default
 
+> kubectl describe nodes
+
+
+
