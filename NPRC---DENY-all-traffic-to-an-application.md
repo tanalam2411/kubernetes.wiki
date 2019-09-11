@@ -1,0 +1,1 @@
+**DENY all traffic to an application**
