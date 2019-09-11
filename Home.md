@@ -6,8 +6,9 @@
 6) https://coreos.com/tectonic/ - provides enterprise-ready tools to deploy and manage Kubernetes clusters.
 7) https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/create-cluster-kubeadm/
 8) https://github.com/portworx/kvdb
+9) https://github.com/ramitsurana/awesome-kubernetes/wiki/Awesome---Kubernetes
 
-
+----------------------------------------------------------------------------------------------------
 Youtube channel - 
 1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ
 
