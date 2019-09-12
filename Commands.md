@@ -25,5 +25,6 @@
 
 > kubectl describe nodes
 
+> kubeadm reset  # reverts any changes made by kubeadm init or kubeadm join
 
 
