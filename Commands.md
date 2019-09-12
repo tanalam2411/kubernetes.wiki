@@ -25,6 +25,10 @@
 
 > kubectl describe nodes
 
-> kubeadm reset  # reverts any changes made by kubeadm init or kubeadm join
+> kubeadm reset  <sup>#Reverts any changes made by kubeadm init or kubeadm join</sup>
+
+> kubeadm token list <sup># Run this on master node to get token</sup>
+
+> kubeadm join --token $token $master_node_ip:6443 --discovery-token-unsafe-skip-ca-verification <sup># Don't skip verf, its just for local
 
 
