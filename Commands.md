@@ -31,4 +31,11 @@
 
 > kubeadm join --token $token $master_node_ip:6443 --discovery-token-unsafe-skip-ca-verification <sup># Don't skip verf, its just for local
 
+> kubectl get -A netpol -n $NAMESPACE <sup>List all network polices. (netpol or networkpolicy)</sub>
+
+> kubectl describe netpol $NET_POLICY_NAME -n $NAMESPACE
+
+> kubectl delete netpol $NET_POLICY_NAME -n $NAMESPACE
+
+
 
