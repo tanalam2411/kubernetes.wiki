@@ -45,7 +45,7 @@
 
 > kubectl edit -f $NET_POLICY_RESOURCE.yaml
 
-> KUBE_EDITOR='nano' kubectl edit netpol access-nginx -n default <sub>nano or vim etc</sub>
+> KUBE_EDITOR='nano' kubectl edit netpol access-nginx -n default <sub># nano or vim etc</sub>
 
 
 
