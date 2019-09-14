@@ -25,13 +25,13 @@
 
 > kubectl describe nodes
 
-> kubeadm reset  <sup>#Reverts any changes made by kubeadm init or kubeadm join</sup>
+> kubeadm reset  <sup># Reverts any changes made by kubeadm init or kubeadm join</sup>
 
 > kubeadm token list <sup># Run this on master node to get token</sup>
 
 > kubeadm join --token $token $master_node_ip:6443 --discovery-token-unsafe-skip-ca-verification <sup># Don't skip verf, its just for local
 
-> kubectl get netpol -n $NAMESPACE <sup>List network polices. (netpol or networkpolicy)</sub>
+> kubectl get netpol -n $NAMESPACE <sup># List network polices. (netpol or networkpolicy)</sub>
 
 > kubectl describe netpol $NET_POLICY_NAME -n $NAMESPACE
 
