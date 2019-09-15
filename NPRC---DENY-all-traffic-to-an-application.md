@@ -78,7 +78,9 @@ default     web-deny-all   app=web        159m
 [tan@kmaster ~]$ kubectl delete netpol web-deny-all -n default
 ```
 
-8) Delete deployment and service
+-------------------------------------------------------------------------
+Cleanup
+
 ```bash
 [tan@kmaster ~]$ kubectl get deploy -n default
 NAME   READY   UP-TO-DATE   AVAILABLE   AGE
@@ -97,3 +99,14 @@ web          ClusterIP   10.108.101.217   <none>        80/TCP    6h43m
 [tan@kmaster ~]$ kubectl delete service web -n default
 service "web" deleted
 ```
+
+```bash
+[tan@kmaster ~]$ kubectl get netpol -n default
+NAME           POD-SELECTOR             AGE
+web-deny-all   app=web                  7h27m
+
+[tan@kmaster ~]$ kubectl delete netpol web-deny-all
+networkpolicy.extensions "web-deny-all" deleted
+```
+
+
