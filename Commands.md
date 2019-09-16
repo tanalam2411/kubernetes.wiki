@@ -47,5 +47,5 @@
 
 > KUBE_EDITOR='nano' kubectl edit netpol access-nginx -n default <sub># nano or vim etc</sub>
 
-
+> kubectl config set-context --current --namespace=$NAMESPACE <sub>#set default NAMESPACE</sub>
 
