@@ -8,7 +8,7 @@
 8) https://github.com/portworx/kvdb
 9) https://github.com/ramitsurana/awesome-kubernetes/wiki/Awesome---Kubernetes
 10) https://github.com/kristenjacobs/container-networking
-
+11) https://github.com/kelseyhightower/kubernetes-the-hard-way#kubernetes-the-hard-way
 ----------------------------------------------------------------------------------------------------
 Youtube channel - 
 1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ
