@@ -1,1 +1,1 @@
-**DENY all traffic from other namespaces***
+**DENY all traffic from other namespaces**
