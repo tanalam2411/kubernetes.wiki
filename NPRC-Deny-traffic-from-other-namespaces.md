@@ -58,3 +58,59 @@ spec:
 [tan@kmaster ~]$ kubectl apply -f net_policies/deny-from-other-namespaces.yaml 
 networkpolicy.networking.k8s.io/deny-from-other-namespaces created
 ```
+
+Trying from `default` namespace:
+```bash
+[tan@kmaster ~]$ kubectl run --generator=run-pod/v1 test-$RANDOM --namespace=default --rm -it --image=alpine -- sh
+If you don't see a command prompt, try pressing enter.
+
+/ # wget -qO- --timeout=2 http://web.secondary
+wget: download timed out
+```
+
+Tying within `secondary` namespace:
+```bash
+[tan@kmaster ~]$ kubectl run --generator=run-pod/v1 test-$RANDOM --namespace=secondary --rm -it --image=alpine -- sh
+If you don't see a command prompt, try pressing enter.
+# web or web.secondary
+/ # wget -qO- --timeout=2 http://web.secondary
+<!DOCTYPE html>
+<html>
+<head>
+```
+
+Delete network policy and try again:
+```bash
+[tan@kmaster ~]$ kubectl delete netpol deny-from-other-namespaces -n secondary
+networkpolicy.extensions "deny-from-other-namespaces" deleted
+```
+
+To access application from another namespace we will have to use `web.secondary` as fqdn to reach the pod. 
+
+```bash
+[tan@kmaster ~]$ kubectl run --generator=run-pod/v1 test-$RANDOM --namespace=default --rm -it --image=alpine -- sh
+If you don't see a command prompt, try pressing enter.
+
+/ # wget -qO- --timeout=2 http://web
+wget: bad address 'web'
+/ # wget -qO- --timeout=2 http://web.secondary
+<!DOCTYPE html>
+<html>
+<head>
+```
+
+____________________________________________________________________________________________
+- `namespace: secondary` : deploys it to `secondary` namespace.
+- It applies the policy to ALL pods in the `secondary` namespace as the `spec.podSelector.matchLabels` is empty and therefore selects all the pods.
+- It allows traffic from ALL pods in the `secondary` namespace, as `spec.ingress.from.podSelector` is empty and therefore selects all pods.
+
+_________________________________________________________________________________________
+Cleanup:
+```bash
+[tan@kmaster ~]$ kubectl delete deployment,service web -n secondary
+deployment.extensions "web" deleted
+service "web" deleted
+
+[tan@kmaster ~]$ kubectl delete namespace secondary
+namespace "secondary" deleted
+```
