@@ -49,3 +49,4 @@
 
 > kubectl config set-context --current --namespace=$NAMESPACE <sub>#set default NAMESPACE</sub>
 
+> kubectl get netpol $NET_POLICY_NAME -n $NAMESPACE -o json
