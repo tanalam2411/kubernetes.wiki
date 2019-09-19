@@ -65,5 +65,13 @@ But, it is preferred to provide full manifest with clear expression if intent.
 _______________________________________________________________________________________________
 Cleanup
 
+```bash
 
+[tan@kmaster ~]$ kubectl delete service,deployment web -n secondary
+service "web" deleted
+deployment.extensions "web" deleted
+
+[tan@kmaster ~]$ kubectl delete namespace secondary
+namespace "secondary" deleted
+```
 
