@@ -1,0 +1,1 @@
+**Allow all traffic from a Namespace**
