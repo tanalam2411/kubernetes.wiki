@@ -1,0 +1,36 @@
+**ALLOW traffic from some pods in another namespace**
+
+It is possible to combine `podSelector` and `namespaceSelector` with an `AND` (intersection) operation. (k8 v1.11 +)
+
+```bash
+[tan@kmaster ~]$ kubectl run web --image=nginx --labels=app=web --expose --port 80
+kubectl run --generator=deployment/apps.v1 is DEPRECATED and will be removed in a future version. Use kubectl run --generator=run-pod/v1 or kubectl create instead.
+service/web created
+deployment.apps/web created
+```
+
+```bash
+[tan@kmaster ~]$ cat net_policies/web-allow-all-ns-monitoring.yaml 
+kind: NetworkPolicy
+apiVersion: networking.k8s.io/v1
+metadata:
+  name: web-allow-all-ns-monitoring
+  namespace: default
+spec:
+  podSelector:
+    matchLabels:
+      app: web
+  ingress:
+    - from:
+      - namespaceSelector:
+          matchLabels:
+            team: operations
+        podSelector:
+          matchLabels:
+            type: monitoring
+```
+
+```bash
+[tan@kmaster ~]$ kubectl apply -f  net_policies/web-allow-all-ns-monitoring.yaml
+networkpolicy.networking.k8s.io/web-allow-all-ns-monitoring created
+```
