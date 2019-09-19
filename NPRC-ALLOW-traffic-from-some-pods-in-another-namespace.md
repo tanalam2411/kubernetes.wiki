@@ -34,3 +34,20 @@ spec:
 [tan@kmaster ~]$ kubectl apply -f  net_policies/web-allow-all-ns-monitoring.yaml
 networkpolicy.networking.k8s.io/web-allow-all-ns-monitoring created
 ```
+
+__________________________________________________________________________________________
+`namespace: default` but no label `type: monitoring`
+
+Blocked:
+```bash
+[tan@kmaster ~]$ kubectl run test-$RANDOM --rm -it --image=alpine -- sh 
+kubectl run --generator=deployment/apps.v1 is DEPRECATED and will be removed in a future version. Use kubectl run --generator=run-pod/v1 or kubectl create instead.
+If you don't see a command prompt, try pressing enter.
+/ # wget -qO- --timeout=2 http://web.default
+wget: download timed out
+/ # exit
+Session ended, resume using 'kubectl attach test-6197-597f56897d-px4v2 -c test-6197 -i -t' command when the pod is running
+deployment.apps "test-6197" deleted
+```
+
+`default` 
