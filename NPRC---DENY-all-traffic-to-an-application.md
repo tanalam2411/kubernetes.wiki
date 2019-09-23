@@ -23,3 +23,17 @@ NAME                             DESIRED   CURRENT   READY   AGE   CONTAINERS   
 replicaset.apps/web-7bdd685f58   1         1         1       14m   web          nginx    app=web,pod-template-hash=7bdd685f58
 
 ```
+
+
+```bash
+$ cat net_policies/web-deny-all.yaml 
+kind: NetworkPolicy
+apiVersion: networking.k8s.io/v1
+metadata:
+  name: web-deny-all
+spec:
+  podSelector:
+    matchLabels:
+      app: web
+  ingress: []
+```
