@@ -50,4 +50,16 @@ Session ended, resume using 'kubectl attach test-6197-597f56897d-px4v2 -c test-6
 deployment.apps "test-6197" deleted
 ```
 
-`default` 
+`namespace: default` label `type: monitoring`
+Blocked:
+```bash
+[tan@kmaster ~(⎈ |kubernetes-admin@kubernetes:default)]$ kubectl run test-$RANDOM --rm -it --labels type=monitoring --image=alpine -- sh
+kubectl run --generator=deployment/apps.v1 is DEPRECATED and will be removed in a future version. Use kubectl run --generator=run-pod/v1 or kubectl create instead.
+If you don't see a command prompt, try pressing enter.
+/ # wget -qO- --timeout=2 http://web
+wget: download timed out
+/ # wget -qO- --timeout=2 http://web.default
+wget: download timed out
+/ #
+```
+
