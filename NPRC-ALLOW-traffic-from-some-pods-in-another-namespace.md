@@ -63,3 +63,41 @@ wget: download timed out
 / #
 ```
 
+Creating namespace by name `other`:
+```bash
+[tan@kmaster ~(⎈ |kubernetes-admin@kubernetes:default)]$ kubectl create namespace other
+namespace/other created
+[tan@kmaster ~(⎈ |kubernetes-admin@kubernetes:default)]$ kubectl label namespace other team=monitoring
+namespace/other labeled
+```
+
+```bash
+[tan@kmaster ~(⎈ |kubernetes-admin@kubernetes:default)]$ kubectl describe namespace other
+Name:         other
+Labels:       team=monitoring
+Annotations:  <none>
+Status:       Active
+
+No resource quota.
+
+No resource limits.
+```
+
+`namespace: other`
+Blocked:
+```bash
+[tan@kmaster ~(⎈ |kubernetes-admin@kubernetes:default)]$ kubectl run test-$RANDOM --rm -it --namespace=other --image=alpine -- sh
+kubectl run --generator=deployment/apps.v1 is DEPRECATED and will be removed in a future version. Use kubectl run --generator=run-pod/v1 or kubectl create instead.
+If you don't see a command prompt, try pressing enter.
+/ # 
+/ # wget -qO- --timeout=2 http://web
+wget: bad address 'web'
+/ # wget -qO- --timeout=2 http://web.default
+wget: download timed out
+/ # 
+```
+
+`namespace: other` label `type: monitoring`
+Allowed:
+```bash
+
