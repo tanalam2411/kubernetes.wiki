@@ -9,10 +9,10 @@
 9) https://github.com/ramitsurana/awesome-kubernetes/wiki/Awesome---Kubernetes
 10) https://github.com/kristenjacobs/container-networking
 11) https://github.com/kelseyhightower/kubernetes-the-hard-way#kubernetes-the-hard-way
-12) https://github.com/linuxacademy/robot-shop/tree/master/K8s/descriptors - sample microservice
+12) https://github.com/linuxacademy/robot-shop/tree/master/K8s/descriptors - sample microservice - https://github.com/instana/robot-shop
 ----------------------------------------------------------------------------------------------------
 Youtube channel - 
-1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ
+1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ 
 
 
 ------ Develop Api-----
