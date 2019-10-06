@@ -3,7 +3,7 @@
 
 > kubectl get all -o wide
 
-> kubectl get all --all-namespaces -o wide
+> kubectl get all --all-namespaces -o wide # --al-namespaces -> -A
 
 > kubectl get nodes
 
@@ -52,3 +52,5 @@
 > kubectl get netpol $NET_POLICY_NAME -n $NAMESPACE -o json
 
 > kubectl config view --minify --output 'jsonpath={..namespace}' <sub>#get current namespace</sub>
+
+> k get pods -n $NAMESPACE -w <sub>-w is watch</sub>
