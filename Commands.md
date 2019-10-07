@@ -53,4 +53,6 @@
 
 > kubectl config view --minify --output 'jsonpath={..namespace}' <sub>#get current namespace</sub>
 
-> k get pods -n $NAMESPACE -w <sub>-w is watch</sub>
+> kubectl get pods -n $NAMESPACE -w <sub>-w is watch</sub>
+
+> kubectl get serviceaccounts -A -o yaml <sub>list all service accounts</sub>
