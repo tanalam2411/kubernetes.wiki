@@ -47,12 +47,12 @@
 
 > KUBE_EDITOR='nano' kubectl edit netpol access-nginx -n default <sub># nano or vim etc</sub>
 
-> kubectl config set-context --current --namespace=$NAMESPACE <sub>#set default NAMESPACE</sub>
+> kubectl config set-context --current --namespace=$NAMESPACE <sub># set default NAMESPACE</sub>
 
 > kubectl get netpol $NET_POLICY_NAME -n $NAMESPACE -o json
 
-> kubectl config view --minify --output 'jsonpath={..namespace}' <sub>#get current namespace</sub>
+> kubectl config view --minify --output 'jsonpath={..namespace}' <sub># get current namespace</sub>
 
-> kubectl get pods -n $NAMESPACE -w <sub>#-w is watch</sub>
+> kubectl get pods -n $NAMESPACE -w <sub># -w is watch</sub>
 
-> kubectl get serviceaccounts -A -o yaml <sub>#list all service accounts</sub>
+> kubectl get serviceaccounts -A -o yaml <sub>#l ist all service accounts</sub>
