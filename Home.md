@@ -14,3 +14,21 @@
 6) [NPRC ALLOW traffic to an application from all namespaces](https://github.com/tanalam2411/kubernetes/wiki/NPRC-ALLOW-traffic-to-an-application-from-all-namespaces)
 
 7) [ALLOW all traffic from a Namespace](https://github.com/tanalam2411/kubernetes/wiki/NPRC-ALLOW-all-traffic-from-a-Namespace)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_______________________________________________________________________________________________
+Blogs
+
+1) [Resource Quotas](https://github.com/tanalam2411/kubernetes/wiki/Blog-Resource-Quotas)
