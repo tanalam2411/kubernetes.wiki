@@ -13,5 +13,6 @@ Links:
 - https://docs.docker.com/config/containers/resource_constraints/
 - https://kubernetes.io/docs/tasks/administer-cluster/manage-resources/memory-default-namespace/#create-a-limitrange-and-a-pod
 - https://stackoverflow.com/questions/55821632/where-can-you-find-the-authoratative-resource-limits-for-a-pod-container-in-a-ku
+- https://stackoverflow.com/questions/51557985/whats-the-difference-between-a-resource-limit-and-a-resource-max-in-limit-range
 
 
