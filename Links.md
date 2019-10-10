@@ -12,6 +12,7 @@
 12) https://github.com/linuxacademy/robot-shop/tree/master/K8s/descriptors - sample microservice - https://github.com/instana/robot-shop
 13) https://github.com/dexidp/dex - an auth-N addon in CoreOS's enterprise Kubernetes solution.
 14) https://github.com/javsalgar/rbac-online-talk - RBAC
+15) https://dzone.com/articles/the-complete-kubernetes-collection-tutorials-and-tools - The Complete Kubernetes Collection  (DZone)
 
 
 
