@@ -55,4 +55,6 @@
 
 > kubectl get pods -n $NAMESPACE -w <sub># -w is watch</sub>
 
-> kubectl get serviceaccounts -A -o yaml <sub>#l ist all service accounts</sub>
+> kubectl get serviceaccounts -A -o yaml <sub># list all service accounts</sub>
+
+> kubectl delete pod <pod_name> --grace-period=0 --force -n <namespace> <sub># force delete pod</sub>
