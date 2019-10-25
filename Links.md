@@ -24,7 +24,7 @@
 - https://github.com/alena1108/kubecon2018
 - https://github.com/kubernetes-sigs/apiserver-builder-alpha
 - https://github.com/kubernetes/sample-controller
-
+- https://github.com/stgarf/minecraft-operator-go
 ----------------------------------------------------------------------------------------------------
 Youtube channel - 
 1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ 
