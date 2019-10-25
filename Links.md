@@ -20,7 +20,7 @@
 20) https://github.com/google/gvisor - gVisor is a user-space kernel, provides an isolation boundary between the application and the host kernel.
 21) https://github.com/kubernetes/kops - production grade Kubernetes cluster up and running.
 ----------------------------------------------------------------------------------------------------
-** CRD's Controllers Operators
+**CRD's Controllers Operators**
 - https://github.com/alena1108/kubecon2018
 - https://github.com/kubernetes-sigs/apiserver-builder-alpha
 - https://github.com/kubernetes/sample-controller
