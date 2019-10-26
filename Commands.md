@@ -71,8 +71,12 @@ spec: {}
 status: {}
 ```
 
-> **Kind of MAN page of the object**
+> **Kind of MAN page of the object** `explain 
 ```bash
+$ kubectl  | grep explain
+  explain        Documentation of resources
+
+
 $ kubectl explain pod
 KIND:     Pod
 VERSION:  v1
