@@ -58,3 +58,101 @@
 > kubectl get serviceaccounts -A -o yaml <sub># list all service accounts</sub>
 
 > kubectl delete pod <pod_name> --grace-period=0 --force -n <namespace> <sub># force delete pod</sub>
+
+> `--dry-run` It just displays the yaml of the manifest but doesn't creates the object.
+```bash
+$ kubectl create namespace ttt -o yaml --dry-run
+apiVersion: v1
+kind: Namespace
+metadata:
+  creationTimestamp: null
+  name: ttt
+spec: {}
+status: {}
+```
+
+> **Kind of MAN page of the object**
+```bash
+$ kubectl explain pod
+KIND:     Pod
+VERSION:  v1
+
+DESCRIPTION:
+     Pod is a collection of containers that can run on a host. This resource is
+     created by clients and scheduled onto hosts.
+
+FIELDS:
+   apiVersion	<string>
+     APIVersion defines the versioned schema of this representation of an
+     object. Servers should convert recognized schemas to the latest internal
+     value, and may reject unrecognized values. More info:
+     https://git.k8s.io/community/contributors/devel/api-conventions.md#resources
+
+   kind	<string>
+...
+
+$ kubectl explain pod.apiVersion
+
+$ kubectl explain pod.spec
+```
+
+> **Show complete schema of the object**
+```bash
+$ kubectl explain pod --recursive
+KIND:     Pod
+VERSION:  v1
+
+DESCRIPTION:
+     Pod is a collection of containers that can run on a host. This resource is
+     created by clients and scheduled onto hosts.
+
+FIELDS:
+   apiVersion	<string>
+   kind	<string>
+   metadata	<Object>
+      annotations	<map[string]string>
+      clusterName	<string>
+      creationTimestamp	<string>
+      deletionGracePeriodSeconds	<integer>
+      deletionTimestamp	<string>
+      finalizers	<[]string>
+      generateName	<string>
+      generation	<integer>
+      initializers	<Object>
+         pending	<[]Object>
+            name	<string>
+         result	<Object>
+            apiVersion	<string>
+            code	<integer>
+            details	<Object>
+               causes	<[]Object>
+                  field	<string>
+                  message	<string>
+                  reason	<string>
+...
+
+
+$ kubectl explain pod.metadata --recursive
+KIND:     Pod
+VERSION:  v1
+
+RESOURCE: metadata <Object>
+
+DESCRIPTION:
+     Standard object's metadata. More info:
+     https://git.k8s.io/community/contributors/devel/api-conventions.md#metadata
+
+     ObjectMeta is metadata that all persisted resources must have, which
+     includes all objects users must create.
+
+FIELDS:
+   annotations	<map[string]string>
+   clusterName	<string>
+   creationTimestamp	<string>
+   deletionGracePeriodSeconds	<integer>
+   deletionTimestamp	<string>
+   finalizers	<[]string>
+   generateName	<string>
+   generation	<integer>
+```
+
