@@ -19,13 +19,19 @@
 19) *** https://book.kubebuilder.io - https://github.com/kubernetes-sigs/kubebuilder
 20) https://github.com/google/gvisor - gVisor is a user-space kernel, provides an isolation boundary between the application and the host kernel.
 21) https://github.com/kubernetes/kops - production grade Kubernetes cluster up and running.
+22) Blogs - https://sysdig.com/blog/
+
 ----------------------------------------------------------------------------------------------------
 **CRD's Controllers Operators**
+- https://github.com/kubernetes-sigs/kubebuilder
+- https://github.com/operator-framework/operator-sdk
 - https://github.com/alena1108/kubecon2018
 - https://github.com/kubernetes-sigs/apiserver-builder-alpha
 - https://github.com/kubernetes/sample-controller
 - https://github.com/stgarf/minecraft-operator-go
-- https://github.com/feloy/operator
+- https://github.com/feloy/operator - https://medium.com/@feloy
+- Book - https://www.oreilly.com/library/view/programming-kubernetes
+
 ----------------------------------------------------------------------------------------------------
 Youtube channel - 
 1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ 
