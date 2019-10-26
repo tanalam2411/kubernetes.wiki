@@ -31,6 +31,8 @@
 - https://github.com/stgarf/minecraft-operator-go
 - https://github.com/feloy/operator - https://medium.com/@feloy
 - Book - https://www.oreilly.com/library/view/programming-kubernetes
+- https://github.com/awslabs/aws-service-operator
+
 
 ----------------------------------------------------------------------------------------------------
 Youtube channel - 
