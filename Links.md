@@ -33,6 +33,9 @@
 - Book - https://www.oreilly.com/library/view/programming-kubernetes
 - https://github.com/awslabs/aws-service-operator
 - https://github.com/kubernetes-sigs/controller-tools `controller-tools Project is a set of go libraries for building Controllers.`
+- https://github.com/GoogleCloudPlatform/metacontroller
+- https://github.com/kubernetes-csi/external-snapshotter `https://kubernetes.io/docs/concepts/storage/volume-snapshots/`
+- https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources/
 
 
 ----------------------------------------------------------------------------------------------------
