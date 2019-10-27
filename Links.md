@@ -3,22 +3,22 @@
 3) https://rancher.com/
 4) https://coreos.com/operators/
 5) https://github.com/jfrog
-6) https://coreos.com/tectonic/ - provides enterprise-ready tools to deploy and manage Kubernetes clusters.
+6) https://coreos.com/tectonic/ - `provides enterprise-ready tools to deploy and manage Kubernetes clusters.`
 7) https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/create-cluster-kubeadm/
 8) https://github.com/portworx/kvdb
 9) https://github.com/ramitsurana/awesome-kubernetes/wiki/Awesome---Kubernetes
 10) https://github.com/kristenjacobs/container-networking
 11) https://github.com/kelseyhightower/kubernetes-the-hard-way#kubernetes-the-hard-way
-12) https://github.com/linuxacademy/robot-shop/tree/master/K8s/descriptors - sample microservice - https://github.com/instana/robot-shop
-13) https://github.com/dexidp/dex - an auth-N addon in CoreOS's enterprise Kubernetes solution.
-14) https://github.com/javsalgar/rbac-online-talk - RBAC
-15) https://dzone.com/articles/the-complete-kubernetes-collection-tutorials-and-tools - The Complete Kubernetes Collection  (DZone)
-16) https://github.com/GoogleContainerTools/kaniko - Build Images In Kubernetes
-17) https://skaffold.dev/ - Easy and Repeatable Kubernetes Development
-18) https://github.com/cloud-ark - Building enterprise workflows (like SaaS, AI, Analytics, CI/CD) on Kubernetes
+12) https://github.com/linuxacademy/robot-shop/tree/master/K8s/descriptors - `sample microservice - https://github.com/instana/robot-shop`
+13) https://github.com/dexidp/dex - `an auth-N addon in CoreOS's enterprise Kubernetes solution.`
+14) https://github.com/javsalgar/rbac-online-talk - `RBAC`
+15) https://dzone.com/articles/the-complete-kubernetes-collection-tutorials-and-tools - `The Complete Kubernetes Collection  (DZone)`
+16) https://github.com/GoogleContainerTools/kaniko - `Build Images In Kubernetes`
+17) https://skaffold.dev/ - `Easy and Repeatable Kubernetes Development`
+18) https://github.com/cloud-ark - `Building enterprise workflows (like SaaS, AI, Analytics, CI/CD) on Kubernetes`
 19) *** https://book.kubebuilder.io - https://github.com/kubernetes-sigs/kubebuilder
-20) https://github.com/google/gvisor - gVisor is a user-space kernel, provides an isolation boundary between the application and the host kernel.
-21) https://github.com/kubernetes/kops - production grade Kubernetes cluster up and running.
+20) https://github.com/google/gvisor - `gVisor is a user-space kernel, provides an isolation boundary between the application and the host kernel.`
+21) https://github.com/kubernetes/kops - `production grade Kubernetes cluster up and running.`
 22) Blogs - https://sysdig.com/blog/
 
 ----------------------------------------------------------------------------------------------------
