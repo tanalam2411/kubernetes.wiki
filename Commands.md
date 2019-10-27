@@ -160,3 +160,24 @@ FIELDS:
    generation	<integer>
 ```
 
+> Supported API resources on the server
+```bash
+$ kubectl api-resources
+NAME                              SHORTNAMES   APIGROUP                       NAMESPACED   KIND
+bindings                                                                      true         Binding
+componentstatuses                 cs                                          false        ComponentStatus
+configmaps                        cm                                          true         ConfigMap
+...
+```
+
+> Supported API versions on the server, in the form of "group/version"
+```bash
+$ kubectl api-versions
+admissionregistration.k8s.io/v1beta1
+apiextensions.k8s.io/v1beta1
+apiregistration.k8s.io/v1
+apiregistration.k8s.io/v1beta1
+apps/v1
+...
+v1
+```
