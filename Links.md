@@ -37,7 +37,9 @@
 - https://github.com/kubernetes-csi/external-snapshotter `https://kubernetes.io/docs/concepts/storage/volume-snapshots/`
 - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources/
 - Stefan Schimanski
-
+- https://github.com/kubeless/kubeless `Kubernetes Native Serverless Framework`
+- https://github.com/aaronlevy/kube-controller-demo
+- ****** https://github.com/operator-framework/awesome-operators
 ----------------------------------------------------------------------------------------------------
 Youtube channel - 
 1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ 
