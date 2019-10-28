@@ -39,7 +39,7 @@
 - Stefan Schimanski
 - https://github.com/kubeless/kubeless `Kubernetes Native Serverless Framework`
 - https://github.com/aaronlevy/kube-controller-demo
-- ****** https://github.com/operator-framework/awesome-operators
+- ******https://github.com/operator-framework/awesome-operators******
 ----------------------------------------------------------------------------------------------------
 Youtube channel - 
 1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ 
