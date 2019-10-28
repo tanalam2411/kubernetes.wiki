@@ -36,7 +36,7 @@
 - https://github.com/GoogleCloudPlatform/metacontroller
 - https://github.com/kubernetes-csi/external-snapshotter `https://kubernetes.io/docs/concepts/storage/volume-snapshots/`
 - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources/
-
+- Stefan Schimanski
 
 ----------------------------------------------------------------------------------------------------
 Youtube channel - 
