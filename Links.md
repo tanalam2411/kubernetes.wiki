@@ -40,6 +40,9 @@
 - https://github.com/kubeless/kubeless `Kubernetes Native Serverless Framework`
 - https://github.com/aaronlevy/kube-controller-demo
 - ******https://github.com/operator-framework/awesome-operators******
+- https://www.dropbox.com/s/b74i7jslhz1u7l0/2018-08-01-GopherConUK-Using%20and%20extending%20the%20Kubernetes%20API%20programmatically.pdf?dl=0
+- https://github.com/openshift-talks/k8s-go `https://www.katacoda.com/mhausenblas/scenarios/k8s-go`
+
 ----------------------------------------------------------------------------------------------------
 Youtube channel - 
 1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ 
