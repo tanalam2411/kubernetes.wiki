@@ -44,6 +44,7 @@
 - https://github.com/openshift-talks/k8s-go `https://www.katacoda.com/mhausenblas/scenarios/k8s-go`
 - https://github.com/rook/rook/blob/master/cluster/examples/kubernetes/ceph/operator.yaml
 - https://github.com/oracle/mysql-operator/tree/master/mysql-operator
+- **https://github.com/banzaicloud/kafka-operator**
 ----------------------------------------------------------------------------------------------------
 Youtube channel - 
 1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ 
