@@ -46,6 +46,7 @@
 - https://github.com/oracle/mysql-operator/tree/master/mysql-operator
 - **https://github.com/banzaicloud/kafka-operator**
 - Youtube search - daniel smith kubernetes
+- https://github.com/vitessio/vitess-operator
 ----------------------------------------------------------------------------------------------------
 Youtube channel - 
 1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ 
