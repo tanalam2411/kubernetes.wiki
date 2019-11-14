@@ -51,6 +51,7 @@
 - https://github.com/munnerz/k8s-api-pager-demo
 - https://github.com/coreos/etcd-operator
 - https://github.com/coreos/prometheus-operator
+- https://banzaicloud.com/blog/operator-sdk/
 ----------------------------------------------------------------------------------------------------
 Youtube channel - 
 1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ 
