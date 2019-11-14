@@ -49,6 +49,8 @@
 - https://github.com/vitessio/vitess-operator
 - **https://github.com/kubeflow?utf8=%E2%9C%93&q=operator&type=&language=**
 - https://github.com/munnerz/k8s-api-pager-demo
+- https://github.com/coreos/etcd-operator
+- https://github.com/coreos/prometheus-operator
 ----------------------------------------------------------------------------------------------------
 Youtube channel - 
 1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ 
