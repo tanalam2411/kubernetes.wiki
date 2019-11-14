@@ -48,6 +48,7 @@
 - Youtube search - daniel smith kubernetes
 - https://github.com/vitessio/vitess-operator
 - **https://github.com/kubeflow?utf8=%E2%9C%93&q=operator&type=&language=**
+- https://github.com/munnerz/k8s-api-pager-demo
 ----------------------------------------------------------------------------------------------------
 Youtube channel - 
 1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ 
