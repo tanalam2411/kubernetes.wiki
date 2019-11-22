@@ -52,7 +52,7 @@
 - https://github.com/coreos/etcd-operator
 - https://github.com/coreos/prometheus-operator
 - https://banzaicloud.com/blog/operator-sdk/
-- **https://www.seldon.io/tech/products/core/** - `deploying machine learning models on Kubernetes` `https://github.com/SeldonIO/seldon-core/tree/master/operator`
+- **https://www.seldon.io/tech/products/core/** - `deploying machine learning models on Kubernetes` - https://github.com/SeldonIO/seldon-core/tree/master/operator
 ----------------------------------------------------------------------------------------------------
 Youtube channel - 
 1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ 
