@@ -55,7 +55,7 @@
 - **https://www.seldon.io/tech/products/core/** - `deploying machine learning models on Kubernetes` - https://github.com/SeldonIO/seldon-core/tree/master/operator
 - https://github.com/kubernetes-sigs/controller-tools
 - https://github.com/gianarb/todo-crd
-- https://github.com/heptiolabs
+- https://github.com/heptiolabs | https://github.com/heptio
 ----------------------------------------------------------------------------------------------------
 Youtube channel - 
 1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ 
