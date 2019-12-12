@@ -59,6 +59,35 @@
 - https://dev4devs.com/
 - **https://github.com/cloud-ark/kubeplus**
 - ***https://medium.com/@cloudark***
+- **https://github.com/vmware-tanzu/velero**
+- https://github.com/search?l=Go&p=64&q=kubernetes+operator&type=Repositories
+
+- https://github.com/lwolf/kube-cleanup-operator
+- https://github.com/keel-hq/keel
+- https://github.com/flant/shell-operator
+- *https://github.com/kudobuilder/kudo*
+- https://github.com/heptiolabs/eventrouter
+
+- https://github.com/vshn/k8up
+- https://github.com/FairwindsOps/rbac-manager
+
+- https://github.com/caicloud/learning-unit-testing-for-k8s-operator
+- https://github.com/Daimler/namespace-provisioner
+
+- **https://github.com/tekliner/rabbitmq-operator**  | https://github.com/toha10/rabbitmq-operator
+
+- *https://github.com/hrishin/podset-operator*
+
+- https://github.com/sebgroup/repo-operator
+
+- https://github.com/foxish/kubernetes-operator-test
+
+- https://github.com/WtfJoke/podreplica-operator
+
+- https://github.com/pablokbs/youtube-operator
+
+- https://github.com/bborbe/kafka-k8s-topic-controller
+
 ----------------------------------------------------------------------------------------------------
 Youtube channel - 
 1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ 
