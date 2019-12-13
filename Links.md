@@ -20,6 +20,8 @@
 20) https://github.com/google/gvisor - `gVisor is a user-space kernel, provides an isolation boundary between the application and the host kernel.`
 21) https://github.com/kubernetes/kops - `production grade Kubernetes cluster up and running.`
 22) Blogs - https://sysdig.com/blog/
+23) https://kube.academy/courses
+24) https://thepodlets.io/
 
 ----------------------------------------------------------------------------------------------------
 **CRD's Controllers Operators**
@@ -89,6 +91,10 @@
 - https://github.com/bborbe/kafka-k8s-topic-controller
 
 - https://github.com/wso2/k8s-apim-operator
+
+- https://kubedex.com/operators/
+
+- https://octetz.com/posts/k8s-controllers-vs-operators
 ----------------------------------------------------------------------------------------------------
 Youtube channel - 
 1) https://www.youtube.com/watch?v=9YYeE-bMWv8&list=PLvmPtYZtoXOENHJiAQc6HmV2jmuexKfrJ 
