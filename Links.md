@@ -22,6 +22,7 @@
 22) Blogs - https://sysdig.com/blog/
 23) https://kube.academy/courses
 24) https://thepodlets.io/
+25) https://kubectl.docs.kubernetes.io/ - kubectl book
 
 ----------------------------------------------------------------------------------------------------
 **CRD's Controllers Operators**
